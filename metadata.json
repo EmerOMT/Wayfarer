@@ -1,0 +1,6 @@
+{
+  "name": "Wayfarer",
+  "description": "Multi-stop road-trip planner with an interactive Google Map, draggable stop reordering, drive-time leg summaries, and day-by-day scenic stop notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
